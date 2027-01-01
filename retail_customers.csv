@@ -1,0 +1,201 @@
+Customer_ID,Product_Category,Purchase_Amount,Purchase_Date,Payment_Mode
+1052,Electronics,3251,2026-01-01,Debit Card
+1093,Beauty,204,2026-01-02,Debit Card
+1015,Electronics,5422,2026-01-03,Credit Card
+1072,Groceries,5515,2026-01-04,Debit Card
+1061,Clothing,5069,2026-01-05,UPI
+1021,Furniture,1076,2026-01-06,UPI
+1083,Groceries,9383,2026-01-07,Credit Card
+1087,Electronics,7227,2026-01-08,Cash
+1075,Furniture,4342,2026-01-09,Credit Card
+1075,Electronics,7166,2026-01-10,Credit Card
+1088,Electronics,7279,2026-01-11,Cash
+1100,Clothing,8187,2026-01-12,Cash
+1024,Furniture,6999,2026-01-13,Cash
+1003,Furniture,4665,2026-01-14,UPI
+1022,Clothing,835,2026-01-15,Debit Card
+1053,Groceries,1893,2026-01-16,UPI
+1002,Electronics,4952,2026-01-17,Debit Card
+1088,Beauty,8511,2026-01-18,UPI
+1030,Electronics,1030,2026-01-19,Debit Card
+1038,Electronics,5377,2026-01-20,UPI
+1002,Groceries,9761,2026-01-21,Cash
+1064,Electronics,9132,2026-01-22,Credit Card
+1060,Clothing,8508,2026-01-23,UPI
+1021,Clothing,6149,2026-01-24,Debit Card
+1033,Furniture,3038,2026-01-25,Cash
+1076,Beauty,1350,2026-01-26,UPI
+1058,Electronics,7760,2026-01-27,UPI
+1022,Electronics,2131,2026-01-28,Cash
+1089,Groceries,9404,2026-01-29,UPI
+1049,Clothing,1864,2026-01-30,Credit Card
+1091,Beauty,1281,2026-01-31,UPI
+1059,Furniture,712,2026-02-01,Credit Card
+1042,Clothing,8005,2026-02-02,Credit Card
+1092,Furniture,5437,2026-02-03,Cash
+1060,Groceries,759,2026-02-04,UPI
+1080,Groceries,3872,2026-02-05,Cash
+1015,Electronics,7604,2026-02-06,UPI
+1062,Beauty,3543,2026-02-07,UPI
+1062,Furniture,4270,2026-02-08,Debit Card
+1047,Clothing,9862,2026-02-09,UPI
+1062,Groceries,780,2026-02-10,Cash
+1051,Electronics,7204,2026-02-11,Credit Card
+1055,Electronics,8330,2026-02-12,UPI
+1064,Furniture,3347,2026-02-13,Debit Card
+1003,Groceries,4449,2026-02-14,Cash
+1051,Beauty,1879,2026-02-15,UPI
+1007,Groceries,3706,2026-02-16,Cash
+1021,Furniture,7453,2026-02-17,Debit Card
+1073,Furniture,2944,2026-02-18,Debit Card
+1039,Groceries,9635,2026-02-19,Cash
+1018,Furniture,5388,2026-02-20,UPI
+1004,Groceries,2341,2026-02-21,Credit Card
+1089,Clothing,6817,2026-02-22,Debit Card
+1060,Groceries,2679,2026-02-23,UPI
+1014,Groceries,6684,2026-02-24,UPI
+1009,Furniture,7621,2026-02-25,Credit Card
+1090,Furniture,4652,2026-02-26,Debit Card
+1053,Electronics,6081,2026-02-27,Debit Card
+1002,Electronics,6865,2026-02-28,UPI
+1084,Clothing,3049,2026-03-01,UPI
+1092,Electronics,7590,2026-03-02,Credit Card
+1060,Groceries,7105,2026-03-03,Credit Card
+1071,Furniture,2689,2026-03-04,Debit Card
+1044,Electronics,9407,2026-03-05,Cash
+1008,Electronics,9740,2026-03-06,Debit Card
+1047,Clothing,4811,2026-03-07,UPI
+1035,Clothing,3039,2026-03-08,Debit Card
+1078,Groceries,8727,2026-03-09,Cash
+1081,Furniture,6078,2026-03-10,Credit Card
+1036,Clothing,9287,2026-03-11,Cash
+1050,Electronics,6503,2026-03-12,Cash
+1004,Furniture,1051,2026-03-13,Cash
+1002,Furniture,1887,2026-03-14,Credit Card
+1006,Electronics,7033,2026-03-15,Cash
+1054,Clothing,2627,2026-03-16,Cash
+1004,Electronics,9960,2026-03-17,Cash
+1054,Furniture,4200,2026-03-18,UPI
+1093,Beauty,5252,2026-03-19,Cash
+1063,Beauty,2938,2026-03-20,Credit Card
+1018,Groceries,5932,2026-03-21,Cash
+1090,Electronics,5587,2026-03-22,Cash
+1044,Electronics,8202,2026-03-23,Credit Card
+1034,Groceries,5736,2026-03-24,Cash
+1074,Groceries,4113,2026-03-25,Credit Card
+1062,Groceries,1266,2026-03-26,Cash
+1100,Furniture,7923,2026-03-27,Credit Card
+1014,Electronics,4580,2026-03-28,Cash
+1095,Furniture,4307,2026-03-29,Cash
+1048,Groceries,5926,2026-03-30,UPI
+1015,Electronics,3573,2026-03-31,UPI
+1072,Furniture,9145,2026-04-01,Cash
+1078,Furniture,2282,2026-04-02,Cash
+1087,Groceries,9167,2026-04-03,Debit Card
+1062,Electronics,6948,2026-04-04,Credit Card
+1040,Groceries,617,2026-04-05,Debit Card
+1085,Electronics,8506,2026-04-06,UPI
+1080,Beauty,9008,2026-04-07,UPI
+1082,Clothing,4174,2026-04-08,UPI
+1053,Clothing,3467,2026-04-09,UPI
+1024,Clothing,1025,2026-04-10,Cash
+1026,Groceries,7868,2026-04-11,UPI
+1089,Beauty,5945,2026-04-12,Cash
+1060,Electronics,9908,2026-04-13,Cash
+1041,Furniture,612,2026-04-14,UPI
+1029,Electronics,7743,2026-04-15,UPI
+1015,Furniture,7787,2026-04-16,Credit Card
+1045,Electronics,928,2026-04-17,Debit Card
+1065,Beauty,7364,2026-04-18,UPI
+1089,Furniture,9067,2026-04-19,Credit Card
+1071,Groceries,6188,2026-04-20,Credit Card
+1009,Electronics,2704,2026-04-21,Debit Card
+1088,Electronics,3167,2026-04-22,Cash
+1001,Furniture,2986,2026-04-23,UPI
+1008,Groceries,1322,2026-04-24,Debit Card
+1088,Groceries,4279,2026-04-25,UPI
+1063,Beauty,1771,2026-04-26,Credit Card
+1011,Groceries,5273,2026-04-27,Credit Card
+1081,Groceries,5304,2026-04-28,Cash
+1008,Groceries,2343,2026-04-29,Credit Card
+1035,Clothing,7006,2026-04-30,Credit Card
+1035,Beauty,7557,2026-05-01,Debit Card
+1033,Electronics,3640,2026-05-02,UPI
+1005,Furniture,3966,2026-05-03,UPI
+1041,Electronics,5844,2026-05-04,Debit Card
+1028,Beauty,3114,2026-05-05,Cash
+1007,Furniture,5168,2026-05-06,UPI
+1073,Beauty,6117,2026-05-07,Credit Card
+1072,Groceries,8987,2026-05-08,UPI
+1012,Furniture,928,2026-05-09,Credit Card
+1034,Groceries,1565,2026-05-10,Cash
+1033,Electronics,4692,2026-05-11,Debit Card
+1048,Electronics,898,2026-05-12,UPI
+1023,Furniture,7386,2026-05-13,Debit Card
+1062,Furniture,595,2026-05-14,UPI
+1088,Beauty,7600,2026-05-15,Credit Card
+1037,Beauty,8282,2026-05-16,Debit Card
+1099,Groceries,4371,2026-05-17,UPI
+1044,Furniture,4560,2026-05-18,Credit Card
+1086,Electronics,2702,2026-05-19,Debit Card
+1091,Beauty,917,2026-05-20,Debit Card
+1035,Beauty,2982,2026-05-21,UPI
+1065,Electronics,5146,2026-05-22,UPI
+1099,Beauty,5686,2026-05-23,UPI
+1047,Groceries,8535,2026-05-24,Credit Card
+1078,Furniture,5180,2026-05-25,UPI
+1003,Electronics,7466,2026-05-26,Debit Card
+1001,Furniture,4691,2026-05-27,Debit Card
+1005,Beauty,7392,2026-05-28,UPI
+1090,Beauty,5788,2026-05-29,UPI
+1014,Electronics,7851,2026-05-30,Cash
+1027,Groceries,3836,2026-05-31,Debit Card
+1009,Clothing,1367,2026-06-01,Credit Card
+1079,Electronics,1262,2026-06-02,Cash
+1015,Clothing,2356,2026-06-03,UPI
+1090,Clothing,8060,2026-06-04,UPI
+1042,Groceries,5361,2026-06-05,Debit Card
+1077,Clothing,5505,2026-06-06,UPI
+1051,Clothing,6741,2026-06-07,Credit Card
+1063,Groceries,4929,2026-06-08,Debit Card
+1096,Clothing,9548,2026-06-09,UPI
+1052,Clothing,7530,2026-06-10,Debit Card
+1096,Clothing,5534,2026-06-11,UPI
+1004,Electronics,9124,2026-06-12,UPI
+1094,Electronics,4530,2026-06-13,UPI
+1023,Electronics,8210,2026-06-14,Credit Card
+1015,Groceries,7001,2026-06-15,Credit Card
+1043,Beauty,5046,2026-06-16,Debit Card
+1029,Clothing,6931,2026-06-17,UPI
+1036,Clothing,7441,2026-06-18,UPI
+1013,Groceries,1153,2026-06-19,Credit Card
+1032,Clothing,2739,2026-06-20,UPI
+1071,Electronics,7256,2026-06-21,Credit Card
+1059,Beauty,1742,2026-06-22,UPI
+1086,Furniture,5493,2026-06-23,Debit Card
+1028,Clothing,1391,2026-06-24,UPI
+1066,Electronics,6513,2026-06-25,UPI
+1042,Furniture,7138,2026-06-26,Cash
+1045,Beauty,2881,2026-06-27,Credit Card
+1062,Furniture,9609,2026-06-28,UPI
+1057,Electronics,1740,2026-06-29,UPI
+1006,Furniture,6372,2026-06-30,Cash
+1028,Groceries,5741,2026-07-01,Cash
+1028,Furniture,9780,2026-07-02,Credit Card
+1044,Clothing,1565,2026-07-03,Cash
+1084,Clothing,8891,2026-07-04,Debit Card
+1030,Groceries,8902,2026-07-05,Cash
+1062,Electronics,7694,2026-07-06,Debit Card
+1075,Clothing,4512,2026-07-07,Credit Card
+1092,Beauty,1524,2026-07-08,Credit Card
+1089,Clothing,9547,2026-07-09,Credit Card
+1062,Clothing,3341,2026-07-10,Credit Card
+1097,Electronics,7619,2026-07-11,Credit Card
+1001,Furniture,3686,2026-07-12,Debit Card
+1027,Clothing,2010,2026-07-13,Debit Card
+1062,Groceries,6788,2026-07-14,Credit Card
+1077,Furniture,3123,2026-07-15,Cash
+1003,Beauty,5501,2026-07-16,UPI
+1070,Electronics,4386,2026-07-17,Credit Card
+1072,Beauty,9105,2026-07-18,Cash
+1027,Furniture,6177,2026-07-19,UPI
